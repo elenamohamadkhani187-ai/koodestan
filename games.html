@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>شهربازی کد | کدستان</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="games">
+    <div class="topbar">
+      <a class="brand" href="index.html"
+        ><span class="brandmark">✿</span
+        ><span>کُدستان<small>ماجراجویی الگوریتمی</small></span></a
+      ><button class="menu-toggle">☰</button>
+      <nav class="mainnav">
+        <a href="index.html">خانه</a><a href="learn.html">اتاق یادگیری</a
+        ><a href="flowlab.html">آزمایشگاه فلوچارت</a
+        ><a href="missions.html">مأموریت‌ها</a
+        ><a class="active" href="games.html">شهربازی کد</a>
+      </nav>
+      <div class="top-actions">
+        <span class="xp">⭐ <b id="xpTop">۰</b> امتیاز</span>
+      </div>
+    </div>
+    <main class="shell inner-page">
+      <div class="page-hero pink">
+        <div>
+          <span class="eyebrow">مرحله ۰۴ · بازی و سرگرمی</span>
+          <h1>شهربازی کُد 🎡</h1>
+          <p>اینجا با بازی کردن، الگوریتمی فکر کردن رو تمرین می‌کنی.</p>
+        </div>
+        <div class="page-hero-art">🎮<span>🎉</span></div>
+      </div>
+      <div class="game-switch">
+        <button class="active" data-game="order">🧩 ترتیب مراحل</button
+        ><button data-game="number">🔢 حدس عدد</button
+        ><button data-game="memory">🔎 کلمه مخفی</button>
+      </div>
+      <section class="game-panel active" id="orderGame">
+        <div class="game-title">
+          <div>
+            <span class="eyebrow">بازی اول</span>
+            <h2>مرتب‌ساز الگوریتم</h2>
+            <p>کارت‌ها قاطی شدن! مراحل درست رو به ترتیب انتخاب کن.</p>
+          </div>
+          <span class="game-hero-icon">🧩</span>
+        </div>
+        <div class="order-instructions">
+          روی کارت‌ها به ترتیب درست کلیک کن. اگر اشتباه باشه، راهنمایی می‌گیری.
+        </div>
+        <div class="order-cards" id="orderCards"></div>
+        <div class="game-result" id="orderResult">منتظر انتخاب‌های توام!</div>
+        <button class="btn ghost" id="newOrder">چالش جدید ↻</button>
+      </section>
+      <section class="game-panel" id="numberGame">
+        <div class="game-title">
+          <div>
+            <span class="eyebrow">بازی دوم</span>
+            <h2>ربات عددی 🤖</h2>
+            <p>من یک عدد بین ۱ تا ۲۰ انتخاب کردم. با راهنمایی من پیداش کن!</p>
+          </div>
+          <span class="game-hero-icon">🔢</span>
+        </div>
+        <div class="number-machine">
+          <div class="robot-face">🤖</div>
+          <div class="machine-bubble" id="numberHint">
+            یه عدد توی ذهنمه... حدس بزن!
+          </div>
+          <div class="guess-row">
+            <input
+              id="guessInput"
+              type="number"
+              min="1"
+              max="20"
+              placeholder="۱ تا ۲۰"
+            /><button class="btn primary" id="guessBtn">حدس بزن!</button>
+          </div>
+          <small id="guessCount">تعداد تلاش: ۰</small
+          ><button class="btn ghost" id="resetGuess">شروع دوباره ↻</button>
+        </div>
+      </section>
+      <section class="game-panel" id="memoryGame">
+        <div class="game-title">
+          <div>
+            <span class="eyebrow">بازی سوم</span>
+            <h2>کلمه مخفی 🔎</h2>
+            <p>
+              با استفاده از راهنمایی‌ها، واژه مربوط به دنیای رایانه رو پیدا کن!
+            </p>
+          </div>
+          <span class="game-hero-icon">💡</span>
+        </div>
+        <div class="word-game-box">
+          <div class="word-level" id="wordLevel">مرحله ۱</div>
+          <div class="word-clue" id="wordClue">
+            راهنمایی اینجا نمایش داده می‌شود.
+          </div>
+          <div class="word-slots" id="wordSlots"></div>
+          <div class="word-letters" id="wordLetters"></div>
+          <div class="word-feedback" id="wordFeedback">
+            حروف را به ترتیب انتخاب کن.
+          </div>
+          <div class="word-actions">
+            <button class="btn ghost" id="wordClear">پاک کردن ↶</button
+            ><button class="btn ghost" id="wordHint">راهنمایی بیشتر 💡</button
+            ><button class="btn primary" id="wordCheck">بررسی جواب ✓</button>
+          </div>
+        </div>
+      </section>
+      <div class="prize-banner">
+        <span>🏅</span>
+        <div>
+          <b>هر بازی، یک قدم به قهرمانی!</b>
+          <p>امتیازهای جمع‌شده در نوار بالای سایت نمایش داده می‌شن.</p>
+        </div>
+      </div>
+      <footer>کُدستان · بازی کن، کشف کن، یاد بگیر 💜</footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

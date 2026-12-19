@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>اتاق یادگیری | کدستان</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="learn">
+    <div class="topbar">
+      <a class="brand" href="index.html"
+        ><span class="brandmark">✿</span
+        ><span>کُدستان<small>ماجراجویی الگوریتمی</small></span></a
+      ><button class="menu-toggle">☰</button>
+      <nav class="mainnav">
+        <a href="index.html">خانه</a
+        ><a class="active" href="learn.html">اتاق یادگیری</a
+        ><a href="flowlab.html">آزمایشگاه فلوچارت</a
+        ><a href="missions.html">مأموریت‌ها</a
+        ><a href="games.html">شهربازی کد</a>
+      </nav>
+      <div class="top-actions">
+        <span class="xp">⭐ <b id="xpTop">۰</b> امتیاز</span>
+      </div>
+    </div>
+    <main class="shell inner-page">
+      <div class="page-hero lavender">
+        <div>
+          <span class="eyebrow">مرحله ۰۱ · یادگیری</span>
+          <h1>اتاق کشفِ الگوریتم‌ها 🔍</h1>
+          <p>اول مفهوم رو بگیر، بعد خودت استاد ساختنش شو.</p>
+        </div>
+        <div class="page-hero-art">📖<span>✦</span></div>
+      </div>
+      <div class="content-layout">
+        <aside class="side-note">
+          <b>نقشه این اتاق</b><a href="#algo">الگوریتم چیه؟</a
+          ><a href="#rules">ویژگی‌ها</a><a href="#flow">فلوچارت</a
+          ><a href="#symbols">نمادها</a><a href="#example">مثال تصویری</a>
+          <div class="tip-box">
+            💡 نکته: هر مرحله باید واضح و قابل انجام باشه.
+          </div>
+        </aside>
+        <div class="lesson-content">
+          <section class="lesson-panel" id="algo">
+            <span class="section-number">01</span>
+            <h2>الگوریتم یعنی چی؟</h2>
+            <p>
+              الگوریتم مجموعه‌ای از دستورهای <b>مرتب، دقیق و پایان‌پذیر</b> است
+              که برای حل یک مسئله یا انجام یک کار مشخص نوشته می‌شود.
+            </p>
+            <div class="analogy">
+              <span>🥪</span>
+              <div>
+                <b>مثال روزمره: درست کردن ساندویچ</b>
+                <p>
+                  نان را آماده کن ← مواد را اضافه کن ← ساندویچ را ببند ← سرو کن.
+                  اگر ترتیب را به‌هم بزنی، نتیجه ممکنه فرق کنه!
+                </p>
+              </div>
+            </div>
+          </section>
+          <section class="lesson-panel" id="rules">
+            <span class="section-number">02</span>
+            <h2>یک الگوریتم خوب چه ویژگی‌هایی داره؟</h2>
+            <div class="feature-grid">
+              <div>
+                <span>🎯</span><b>واضح</b
+                ><small>هر دستور فقط یک معنی روشن داشته باشد.</small>
+              </div>
+              <div>
+                <span>🔢</span><b>مرتب</b
+                ><small>مراحل ترتیب منطقی داشته باشند.</small>
+              </div>
+              <div>
+                <span>🏁</span><b>پایان‌پذیر</b
+                ><small>بعد از تعداد محدودی مرحله تمام شود.</small>
+              </div>
+              <div>
+                <span>📥</span><b>ورودی و خروجی</b
+                ><small>در صورت نیاز داده بگیرد و نتیجه بدهد.</small>
+              </div>
+            </div>
+          </section>
+          <section class="lesson-panel" id="flow">
+            <span class="section-number">03</span>
+            <h2>فلوچارت یا روندنما چیه؟</h2>
+            <p>
+              فلوچارت نمایش تصویری الگوریتم است. به‌جای اینکه فقط دستورها را
+              بنویسیم، آن‌ها را با شکل‌های استاندارد و پیکان به هم وصل می‌کنیم.
+            </p>
+            <div class="flow-preview">
+              <div class="flow-node terminal">شروع</div>
+              <span>↓</span>
+              <div class="flow-node io">دریافت عدد</div>
+              <span>↓</span>
+              <div class="flow-node process">عدد × ۲</div>
+              <span>↓</span>
+              <div class="flow-node io">نمایش جواب</div>
+              <span>↓</span>
+              <div class="flow-node terminal">پایان</div>
+            </div>
+          </section>
+          <section class="lesson-panel" id="symbols">
+            <span class="section-number">04</span>
+            <h2>جعبه ابزار نمادها</h2>
+            <p>روی هر نماد بزن تا کاربردش رو ببینی.</p>
+            <div class="symbol-grid">
+              <button class="symbol-card" data-symbol="terminal">
+                <span class="symbol terminal">شروع</span
+                ><b>پایان / شروع</b></button
+              ><button class="symbol-card" data-symbol="io">
+                <span class="symbol io">ورودی / خروجی</span
+                ><b>دریافت یا نمایش</b></button
+              ><button class="symbol-card" data-symbol="process">
+                <span class="symbol process">محاسبه</span><b>پردازش</b></button
+              ><button class="symbol-card" data-symbol="decision">
+                <span class="symbol decision">شرط؟</span
+                ><b>تصمیم‌گیری</b></button
+              ><button class="symbol-card" data-symbol="arrow">
+                <span class="symbol arrow">↓</span><b>خط جریان</b>
+              </button>
+            </div>
+            <div class="symbol-info" id="symbolInfo">
+              👆 یک نماد رو انتخاب کن تا توضیحش ظاهر بشه.
+            </div>
+          </section>
+          <section class="lesson-panel" id="example">
+            <span class="section-number">05</span>
+            <h2>مثال: دو برابر کردن عدد</h2>
+            <p>
+              این الگوریتم یک عدد می‌گیرد، آن را در ۲ ضرب می‌کند و نتیجه را نشان
+              می‌دهد.
+            </p>
+            <div class="stepper" id="stepper">
+              <div class="step-visual" id="stepVisual">🟢</div>
+              <div class="step-text">
+                <small id="stepCount">مرحله ۱ از ۴</small>
+                <h3 id="stepTitle">شروع</h3>
+                <p id="stepDesc">الگوریتم آماده اجرای دستورهاست.</p>
+              </div>
+              <div class="step-controls">
+                <button class="btn small ghost" id="prevStep">قبلی</button
+                ><button class="btn small primary" id="nextStep">
+                  مرحله بعد ←
+                </button>
+              </div>
+            </div>
+          </section>
+          <div class="next-banner">
+            <div>
+              <b>حالا نوبت خودته!</b>
+              <p>برو آزمایشگاه و یک فلوچارت واقعی بساز.</p>
+            </div>
+            <a class="btn primary" href="flowlab.html">رفتن به آزمایشگاه 🧪</a>
+          </div>
+        </div>
+      </div>
+      <footer>کُدستان · یادگیری با کشف کردن 💜</footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

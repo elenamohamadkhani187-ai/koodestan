@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>مأموریت‌ها | کدستان</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="missions">
+    <div class="topbar">
+      <a class="brand" href="index.html"
+        ><span class="brandmark">✿</span
+        ><span>کُدستان<small>ماجراجویی الگوریتمی</small></span></a
+      ><button class="menu-toggle">☰</button>
+      <nav class="mainnav">
+        <a href="index.html">خانه</a><a href="learn.html">اتاق یادگیری</a
+        ><a href="flowlab.html">آزمایشگاه فلوچارت</a
+        ><a class="active" href="missions.html">مأموریت‌ها</a
+        ><a href="games.html">شهربازی کد</a>
+      </nav>
+      <div class="top-actions">
+        <span class="xp">⭐ <b id="xpTop">۰</b> امتیاز</span>
+      </div>
+    </div>
+    <main class="shell inner-page">
+      <div class="page-hero peach">
+        <div>
+          <span class="eyebrow">مرحله ۰۳ · حل مسئله</span>
+          <h1>مرکز مأموریت‌ها 🎯</h1>
+          <p>هر سؤال یک معماست؛ با فکر کردن قفل مرحله بعد رو باز کن!</p>
+        </div>
+        <div class="page-hero-art">🏆<span>❔</span></div>
+      </div>
+      <div class="mission-tabs">
+        <button class="active" data-tab="quiz">آزمون هوشمند</button
+        ><button data-tab="trace">ردیابی الگوریتم</button
+        ><button data-tab="debug">شکار خطا</button>
+      </div>
+      <section class="mission-section active" id="quizTab">
+        <div class="quiz-top">
+          <div>
+            <span class="eyebrow">آزمون مرحله‌ای</span>
+            <h2>🧠 چالش مغز متفکر</h2>
+            <p>به سؤال‌ها جواب بده؛ بلافاصله بازخورد می‌گیری.</p>
+          </div>
+          <div class="quiz-count"><b id="qIndex">۱</b><small>از ۸</small></div>
+        </div>
+        <div class="progress-track"><span id="quizProgress"></span></div>
+        <div class="question-card">
+          <span class="question-tag" id="qTag">سؤال ۱</span>
+          <h3 id="questionText">...</h3>
+          <div class="answers" id="answers"></div>
+          <div class="feedback" id="feedback">
+            یکی از گزینه‌ها رو انتخاب کن 🌟
+          </div>
+          <div class="quiz-controls">
+            <button class="btn ghost" id="restartQuiz">از اول</button
+            ><button class="btn primary" id="nextQuestion" disabled>
+              سؤال بعدی ←
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="mission-section" id="traceTab">
+        <div class="quiz-top">
+          <div>
+            <span class="eyebrow">ردیابی مرحله به مرحله</span>
+            <h2>🧮 خروجی الگوریتم رو پیدا کن</h2>
+            <p>دستورها رو به ترتیب اجرا کن و مقدار نهایی رو حدس بزن.</p>
+          </div>
+          <div class="quiz-count">⌁</div>
+        </div>
+        <div class="trace-card">
+          <div class="code-line"><span>۱</span><code>عدد = ۴</code></div>
+          <div class="code-line"><span>۲</span><code>عدد = عدد + ۳</code></div>
+          <div class="code-line"><span>۳</span><code>عدد = عدد × ۲</code></div>
+          <div class="code-line"><span>۴</span><code>نمایش عدد</code></div>
+          <label class="answer-input"
+            >خروجی نهایی چنده؟
+            <input
+              id="traceAnswer"
+              type="number"
+              placeholder="جوابت رو بنویس" /></label
+          ><button class="btn primary" id="checkTrace">بررسی جواب</button>
+          <div class="feedback" id="traceFeedback">
+            با حوصله مرحله‌ها رو اجرا کن 😉
+          </div>
+        </div>
+      </section>
+      <section class="mission-section" id="debugTab">
+        <div class="quiz-top">
+          <div>
+            <span class="eyebrow">اشکال‌یابی</span>
+            <h2>🐛 کدوم مرحله مشکل داره؟</h2>
+            <p>هدف: دریافت عدد و نمایش دو برابر آن.</p>
+          </div>
+          <div class="quiz-count">!</div>
+        </div>
+        <div class="debug-card">
+          <div class="debug-line">۱. شروع</div>
+          <div class="debug-line">۲. دریافت عدد از کاربر</div>
+          <div class="debug-line wrong-line">
+            ۳. عدد = عدد + ۲ <span>← مشکوک!</span>
+          </div>
+          <div class="debug-line">۴. نمایش عدد</div>
+          <div class="debug-line">۵. پایان</div>
+          <p>برای اینکه «دو برابر» حساب شود، کدام خط باید اصلاح شود؟</p>
+          <div class="answers">
+            <button class="answer-option" data-debug="1">خط ۱</button
+            ><button class="answer-option" data-debug="2">خط ۲</button
+            ><button class="answer-option" data-debug="3">خط ۳</button
+            ><button class="answer-option" data-debug="4">خط ۴</button>
+          </div>
+          <div class="feedback" id="debugFeedback">
+            روی خطی که ایراد دارد بزن.
+          </div>
+        </div>
+      </section>
+      <div class="next-banner">
+        <div>
+          <b>می‌خوای مهارتت رو محک بزنی؟</b>
+          <p>بازی‌های فکری منتظر تو هستن.</p>
+        </div>
+        <a class="btn primary" href="games.html">ورود به شهربازی 🎮</a>
+      </div>
+      <footer>کُدستان · قهرمان حل مسئله شو 🏅</footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

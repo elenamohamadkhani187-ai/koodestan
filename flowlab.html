@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>آزمایشگاه فلوچارت | کدستان</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="flowlab">
+    <div class="topbar">
+      <a class="brand" href="index.html"
+        ><span class="brandmark">✿</span
+        ><span>کُدستان<small>ماجراجویی الگوریتمی</small></span></a
+      ><button class="menu-toggle">☰</button>
+      <nav class="mainnav">
+        <a href="index.html">خانه</a><a href="learn.html">اتاق یادگیری</a
+        ><a class="active" href="flowlab.html">آزمایشگاه فلوچارت</a
+        ><a href="missions.html">مأموریت‌ها</a
+        ><a href="games.html">شهربازی کد</a>
+      </nav>
+      <div class="top-actions">
+        <span class="xp">⭐ <b id="xpTop">۰</b> امتیاز</span>
+      </div>
+    </div>
+    <main class="shell inner-page">
+      <div class="page-hero mint">
+        <div>
+          <span class="eyebrow">مرحله ۰۲ · کارگاه ساخت</span>
+          <h1>آزمایشگاه فلوچارت 🧪</h1>
+          <p>مثل یک نرم‌افزار فلوچارت، بلوک اضافه کن و الگوریتمت رو اجرا کن!</p>
+        </div>
+        <div class="page-hero-art">🔷<span>⚙️</span></div>
+      </div>
+      <div class="lab-intro">
+        <div>
+          <b>چطوری کار می‌کنه؟</b>
+          <p>
+            از ستون ابزارها روی بلوک‌ها بزن تا به نمودارت اضافه بشن. بعد روی هر
+            بلوک کلیک کن و متنش رو تغییر بده. در پایان «اجرای آزمایشی» رو بزن.
+          </p>
+        </div>
+        <span class="lab-buddy">🤖</span>
+      </div>
+      <div class="flow-app">
+        <aside class="toolbox">
+          <h3>🧰 جعبه ابزار</h3>
+          <button data-add="start">
+            <span class="symbol terminal">شروع</span><b>شروع / پایان</b></button
+          ><button data-add="input">
+            <span class="symbol io">دریافت</span><b>ورودی</b></button
+          ><button data-add="process">
+            <span class="symbol process">x = x+1</span><b>پردازش</b></button
+          ><button data-add="decision">
+            <span class="symbol decision">x > 0 ؟</span><b>شرط</b></button
+          ><button data-add="output">
+            <span class="symbol io">نمایش</span><b>خروجی</b>
+          </button>
+          <div class="tool-hint">
+            برای حذف بلوک انتخاب‌شده، دکمه حذف را بزن.
+          </div>
+        </aside>
+        <div class="workspace">
+          <div class="workspace-head">
+            <div>
+              <b>نمودار من</b><small>روی هر بلوک بزن تا ویرایشش کنی</small>
+            </div>
+            <div class="workspace-actions">
+              <button class="btn tiny ghost" id="clearFlow">پاک کردن</button
+              ><button class="btn tiny primary" id="runFlow">
+                ▶ اجرای آزمایشی
+              </button>
+            </div>
+          </div>
+          <div class="flow-canvas" id="flowCanvas">
+            <div class="empty-state" id="emptyState">
+              <span>🧩</span><b>اینجا قراره الگوریتمت ساخته بشه!</b
+              ><small>از جعبه ابزار یک بلوک انتخاب کن.</small>
+            </div>
+          </div>
+          <div class="editor-bar" id="editorBar">
+            <label
+              >متن بلوک انتخاب‌شده
+              <input
+                id="blockText"
+                placeholder="یک بلوک را انتخاب کن..."
+                disabled /></label
+            ><button class="btn tiny danger" id="deleteBlock" disabled>
+              حذف بلوک
+            </button>
+          </div>
+          <div class="run-output" id="runOutput">
+            <b>📟 پنجره اجرا</b>
+            <p>بعد از ساخت نمودار، اجرای آزمایشی نتیجه را اینجا نشان می‌دهد.</p>
+          </div>
+        </div>
+      </div>
+      <section class="challenge-panel">
+        <div>
+          <span class="eyebrow">تمرین کارگاهی</span>
+          <h2>🎯 مأموریت: جمع دو عدد</h2>
+          <p>
+            یک فلوچارت بساز که دو عدد را دریافت کند، جمعشان کند و نتیجه را نمایش
+            دهد.
+          </p>
+        </div>
+        <button class="btn peach" id="loadExample">
+          بارگذاری نمونه آماده ✨
+        </button>
+      </section>
+      <section class="mini-guide">
+        <h2>راهنمای شکل‌ها</h2>
+        <div class="guide-row">
+          <span class="symbol terminal">شروع</span
+          ><span>بیضی: آغاز یا پایان الگوریتم</span
+          ><span class="symbol io">دریافت</span
+          ><span>متوازی‌الاضلاع: ورودی یا خروجی</span
+          ><span class="symbol process">محاسبه</span
+          ><span>مستطیل: انجام پردازش</span
+          ><span class="symbol decision">شرط؟</span
+          ><span>لوزی: بررسی شرط و انتخاب مسیر</span>
+        </div>
+      </section>
+      <footer>کُدستان · هر خطا یک فرصت یادگیریه 💜</footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
